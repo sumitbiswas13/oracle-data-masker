@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.csv
+*.json
+!demo/employees_masked.csv
+!demo/employees_masked.json
+.venv/
+venv/

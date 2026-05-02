@@ -1,0 +1,52 @@
+[
+  {
+    "EMPLOYEE_ID": 101,
+    "FIRST_NAME": "Oscar Foley",
+    "LAST_NAME": "Darren Gibson",
+    "EMAIL": "linda55@example.org",
+    "PHONE_NUMBER": "842-809-8436x776",
+    "SALARY": 10001,
+    "SSN": "078-54-5876",
+    "HIRE_DATE": "2018-03-12"
+  },
+  {
+    "EMPLOYEE_ID": 102,
+    "FIRST_NAME": "Todd Lee",
+    "LAST_NAME": "William Smith",
+    "EMAIL": "zmartin@example.net",
+    "PHONE_NUMBER": "5843372036",
+    "SALARY": 25027,
+    "SSN": "185-58-6263",
+    "HIRE_DATE": "2019-07-01"
+  },
+  {
+    "EMPLOYEE_ID": 103,
+    "FIRST_NAME": "Laura Willis",
+    "LAST_NAME": "Teresa Collins",
+    "EMAIL": "annturner@example.org",
+    "PHONE_NUMBER": "478.694.1070",
+    "SALARY": 745294,
+    "SSN": "043-38-5965",
+    "HIRE_DATE": "2020-01-15"
+  },
+  {
+    "EMPLOYEE_ID": 104,
+    "FIRST_NAME": "Monica Smith",
+    "LAST_NAME": "Michael Miller",
+    "EMAIL": "jweber@example.com",
+    "PHONE_NUMBER": "362-541-4242x98945",
+    "SALARY": 29535,
+    "SSN": "603-12-4725",
+    "HIRE_DATE": "2021-11-03"
+  },
+  {
+    "EMPLOYEE_ID": 105,
+    "FIRST_NAME": "Chad Cook",
+    "LAST_NAME": "Joanna Espinoza",
+    "EMAIL": "petersmichael@example.com",
+    "PHONE_NUMBER": "+1-947-401-5743x09482",
+    "SALARY": 686798,
+    "SSN": "748-85-5951",
+    "HIRE_DATE": "2017-06-20"
+  }
+]

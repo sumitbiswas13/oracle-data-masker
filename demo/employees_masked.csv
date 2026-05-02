@@ -1,0 +1,6 @@
+EMPLOYEE_ID,FIRST_NAME,LAST_NAME,EMAIL,PHONE_NUMBER,SALARY,SSN,HIRE_DATE
+101,Oscar Foley,Darren Gibson,linda55@example.org,842-809-8436x776,10001,078-54-5876,2018-03-12
+102,Todd Lee,William Smith,zmartin@example.net,5843372036,25027,185-58-6263,2019-07-01
+103,Laura Willis,Teresa Collins,annturner@example.org,478.694.1070,745294,043-38-5965,2020-01-15
+104,Monica Smith,Michael Miller,jweber@example.com,362-541-4242x98945,29535,603-12-4725,2021-11-03
+105,Chad Cook,Joanna Espinoza,petersmichael@example.com,+1-947-401-5743x09482,686798,748-85-5951,2017-06-20
